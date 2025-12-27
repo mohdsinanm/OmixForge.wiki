@@ -185,9 +185,9 @@ Ensure Java 11 or later is installed and accessible. Check with `java -version`.
 
 ## Additional Resources
 
-- [[Nextflow Documentation](https://www.nextflow.io/docs/latest/)](https://www.nextflow.io/docs/latest/)
-- [[Docker Documentation](https://docs.docker.com/)](https://docs.docker.com/)
-- [[Nextflow Patterns](https://nextflow-io.github.io/patterns/)](https://nextflow-io.github.io/patterns/)
+- [Nextflow Documentation](https://www.nextflow.io/docs/latest/)
+- [Docker Documentation](https://docs.docker.com/)
+- [Nextflow Patterns](https://nextflow-io.github.io/patterns/)
 
 ## Updating
 
