@@ -53,6 +53,10 @@ See the [README](README.md#for-developers-source) for instructions on setting up
 ## Getting Started
 
 ### First Launch
+
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/6afbf203-d701-4bef-a99f-adca728dd77f" />
+
+
 When you open OmixForge, you will be presented with an **Access Mode** screen:
 *   **Public Mode**: Standard mode for general usage. No authentication required.
 *   **Private Mode**: Intended for shared/secure environments. Requires pre-configured user credentials. Only one private profile is allowed per application
@@ -64,6 +68,9 @@ When you open OmixForge, you will be presented with an **Access Mode** screen:
 *   **Sidebar**: Navigation menu on the left (can be toggled). Access Dashboard, Sample Prep, Status, etc.
 *   **Main Area**: Displays the active feature.
 *   **Toolbar**: Quick actions like toggling the sidebar.
+
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/90332ed5-4969-4c23-873f-91b112a3dff8" />
+
 
 ---
 
@@ -77,11 +84,16 @@ The **Pipeline Dashboard** is your command center.
 3.  **Select Pipeline**: Use the dropdown menu to select a pipeline (e.g., `rnaseq`).
 4.  **Verify & Import**: Review the pipeline details (description, topics) that appear. Click **Import Pipelines** to download it.
 
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/afbb09b0-9d7a-4a4e-8fd1-db03e073c305" />
+
+
 ### Managing Local Pipelines
 1.  Click the **Pipeline** tab.
 2.  You will see a list of all imported pipelines.
 3.  Selecting a pipeline loads its details.
 4.  You can use delete button to remove the pipeline
+
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/c137ba00-9cc1-423f-843a-4af9dc7f7ae5" />
 
 ---
 
@@ -106,6 +118,8 @@ This is the "magic" button for loading raw data:
 1.  Click **Save as CSV**.
 2.  Choose a location. This CSV file path will be used when launching a pipeline.
 
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/ef6bee47-65f4-4e64-b90a-7d071d8465d7" />
+
 ---
 
 ## Running Workflows
@@ -123,6 +137,9 @@ This is the "magic" button for loading raw data:
 6.  Once the pipeline is started you can not run the same pipeline, You can run a different pipeline.
 7.  User can press `Cancel` to cancel the run
 
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/32b19742-f556-4784-8bf1-fcd0c648d0a5" />
+
+
 ---
 
 ## Monitoring & Results
@@ -133,11 +150,18 @@ Swtich to the **Pipeline Status** page.
 *   **Logs**: Select a run to view its live execution log. This mimics the terminal output of Nextflow.
 *   **Outputs**: Once a run is finished (or even during), you can find the results in the `outdir` you specified.
 
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/5b53c1d4-f41a-4741-9a9a-8f1bd8ef7b1e" />
+
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/aba13e7d-982f-4d5a-b07f-1bdf0deeea01" />
+
 ---
 
 ## Private Mode & Encryption
 
 OmixForge offers a **Private Mode** for scenarios where data security is paramount.
+
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/a9384213-b176-463e-b96d-7e5d952cf6a1" />
+
 
 ### How it Works
 *   **Authentication**: Users must create an account (Username & Password) on the initial run.
@@ -163,6 +187,7 @@ Extend OmixForge with community plugins.
 5.  To remove the installed plugin, click `manage` tab in the Plugin Store menu, Click the installed plugin
 6.  Press `Remove` to delete the plugin
 
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/3281c1c6-9d79-4d7f-9832-97175474fc9f" />
 
 ---
 
