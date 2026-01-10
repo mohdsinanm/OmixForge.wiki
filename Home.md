@@ -84,7 +84,8 @@ The **Pipeline Dashboard** is your command center.
 3.  **Select Pipeline**: Use the dropdown menu to select a pipeline (e.g., `rnaseq`).
 4.  **Verify & Import**: Review the pipeline details (description, topics) that appear. Click **Import Pipelines** to download it.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/afbb09b0-9d7a-4a4e-8fd1-db03e073c305" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/70d376e8-e7d3-4823-a5f3-fa3439f548a2" />
+
 
 
 ### Managing Local Pipelines
