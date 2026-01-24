@@ -54,7 +54,7 @@ See the [README](README.md#for-developers-source) for instructions on setting up
 
 ### First Launch
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6afbf203-d701-4bef-a99f-adca728dd77f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/49b025ea-a1e1-4d41-8e53-c512e76e58ff"/>
 
 
 When you open OmixForge, you will be presented with an **Access Mode** screen:
