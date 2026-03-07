@@ -69,7 +69,8 @@ When you open OmixForge, you will be presented with an **Access Mode** screen:
 *   **Main Area**: Displays the active feature.
 *   **Toolbar**: Quick actions like toggling the sidebar.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/90332ed5-4969-4c23-873f-91b112a3dff8" />
+
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/12fc9003-9bb5-4ce4-a1cb-8ed44a3d5875" />
 
 
 ---
@@ -84,7 +85,7 @@ The **Pipeline Dashboard** is your command center.
 3.  **Select Pipeline**: Use the dropdown menu to select a pipeline (e.g., `rnaseq`).
 4.  **Verify & Import**: Review the pipeline details (description, topics) that appear. Click **Import Pipelines** to download it.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/70d376e8-e7d3-4823-a5f3-fa3439f548a2" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/862565a9-5812-483f-a219-62cbe891a3ea" />
 
 
 
@@ -94,7 +95,7 @@ The **Pipeline Dashboard** is your command center.
 3.  Selecting a pipeline loads its details.
 4.  You can use delete button to remove the pipeline
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c137ba00-9cc1-423f-843a-4af9dc7f7ae5" />
+<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/20edb2ee-7c7f-4623-8d92-6cb46517ac4b" />
 
 ---
 
@@ -119,7 +120,90 @@ This is the "magic" button for loading raw data:
 1.  Click **Save as CSV**.
 2.  Choose a location. This CSV file path will be used when launching a pipeline.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ef6bee47-65f4-4e64-b90a-7d071d8465d7" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/d438ee4f-d30f-4524-87c2-b64cefdb8653" />
+
+ 
+## Fastq Download
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/a415e8ea-595d-4a56-815b-9a1fcc515e0b" />
+
+The ENA FASTQ Downloader is a built-in tool in OmixForge that lets you:
+- Fetch FASTQ files from the European Nucleotide Archive (ENA)
+- Download multiple files in parallel without blocking the UI
+- Track download progress in real-time
+
+## How to Use
+
+### 1. Open the Tool
+In OmixForge, go to **Samples** → **ENA Fastq Downloader** tab
+
+### 2. Enter Your Accession
+1. **Paste or Upload Accession Lists** - Users can paste SRR/ERR/DRR accession numbers directly or upload a file
+2. **Fetch Metadata from ENA API** - Retrieves FASTQ file information for each accession
+3. **View Fetch Results** - See successful and failed accessions with error details
+4. **Download Files in Parallel** - Non-blocking parallel downloads of FASTQ files using PyQt6 threads
+5. **Track Progress** - Real-time progress updates for downloads
+6. **Consolidate Downloads** - All files downloaded to a single user-selected folder
+ons
+There are two ways to provide accession numbers:
+
+**Option A: Paste directly**
+```
+Click in the text area and paste your accession numbers:
+SRR10376955
+SRR10376956
+SRR10376957
+```
+
+**Option B: Upload a file**
+```
+1. Click "Upload File"
+2. Select a .txt or .csv file containing accession numbers
+3. Each accession on its own line
+```
+
+### 3. Fetch Accession Data
+1. Click **"Fetch Accessions"** button
+2. You'll see a loading spinner showing progress
+3. The system queries the ENA API for each accession
+
+### 4. Review Results
+After fetching completes, you'll see two tables:
+
+**Successful Results Table:**
+- Shows all successfully fetched accessions
+- Displays sample info, organism name, and number of files
+- Status shows ✓ for ready to download
+
+**Failed Results Table:**
+- Shows any accessions that failed to fetch
+- Displays the reason for failure
+- You can retry with just those accessions if needed
+
+### 5. Select Download Folder
+1. Click **"Select Download Folder"**
+2. Choose where to save all the FASTQ files
+3. The path will be displayed in the UI
+
+### 6. Download Files
+1. Click **"Download All Files"**
+2. A progress bar shows download progress
+3. Individual file statuses appear (✓ for success, ✗ for failure)
+4. When complete, all files are in your selected folder
+
+## Accession Number Formats
+
+The tool supports these accession types:
+- **SRR**: NCBI Sequence Read Archive
+- **ERR**: ENA Run Accessions
+- **DRR**: DDBJ Run Accessions
+
+Examples:
+```
+SRR10376955
+SRR10376956
+ERR123456
+DRR654321
+```
 
 ---
 
@@ -138,7 +222,7 @@ This is the "magic" button for loading raw data:
 6.  Once the pipeline is started you can not run the same pipeline, You can run a different pipeline.
 7.  User can press `Cancel` to cancel the run
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/32b19742-f556-4784-8bf1-fcd0c648d0a5" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/de488985-699b-4e9e-b61b-15df94e1b18c" />
 
 
 ---
@@ -151,9 +235,9 @@ Swtich to the **Pipeline Status** page.
 *   **Logs**: Select a run to view its live execution log. This mimics the terminal output of Nextflow.
 *   **Outputs**: Once a run is finished (or even during), you can find the results in the `outdir` you specified.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5b53c1d4-f41a-4741-9a9a-8f1bd8ef7b1e" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/30215388-06c2-4ade-b9c3-da0ec65af79e" />
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aba13e7d-982f-4d5a-b07f-1bdf0deeea01" />
+<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/e3fce85d-c6b1-4f7a-96b5-6d76021dae4b" />
 
 ---
 
@@ -188,7 +272,7 @@ Extend OmixForge with community plugins.
 5.  To remove the installed plugin, click `manage` tab in the Plugin Store menu, Click the installed plugin
 6.  Press `Remove` to delete the plugin
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3281c1c6-9d79-4d7f-9832-97175474fc9f" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/6ddbebee-7bb9-4734-9cff-7f0436471b6a" />
 
 ---
 
