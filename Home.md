@@ -54,7 +54,7 @@ See the [README](README.md#for-developers-source) for instructions on setting up
 
 ### First Launch
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/49b025ea-a1e1-4d41-8e53-c512e76e58ff"/>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8d7427a9-f60a-46c0-a5ed-366e2c999a6f"/>
 
 
 When you open OmixForge, you will be presented with an **Access Mode** screen:
@@ -70,7 +70,7 @@ When you open OmixForge, you will be presented with an **Access Mode** screen:
 *   **Toolbar**: Quick actions like toggling the sidebar.
 
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/12fc9003-9bb5-4ce4-a1cb-8ed44a3d5875" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/6b2db37c-06b2-446c-ac49-9cb9e807a2ac" />
 
 
 ---
@@ -85,8 +85,7 @@ The **Pipeline Dashboard** is your command center.
 3.  **Select Pipeline**: Use the dropdown menu to select a pipeline (e.g., `rnaseq`).
 4.  **Verify & Import**: Review the pipeline details (description, topics) that appear. Click **Import Pipelines** to download it.
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/862565a9-5812-483f-a219-62cbe891a3ea" />
-
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/7eb98da2-15d2-49c8-bbbe-3a8a3abce007" />
 
 
 ### Managing Local Pipelines
@@ -95,7 +94,8 @@ The **Pipeline Dashboard** is your command center.
 3.  Selecting a pipeline loads its details.
 4.  You can use delete button to remove the pipeline
 
-<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/20edb2ee-7c7f-4623-8d92-6cb46517ac4b" />
+<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/6eda2dad-9e82-4c62-806d-261e45480a16" />
+
 
 ---
 
@@ -120,11 +120,11 @@ This is the "magic" button for loading raw data:
 1.  Click **Save as CSV**.
 2.  Choose a location. This CSV file path will be used when launching a pipeline.
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/d438ee4f-d30f-4524-87c2-b64cefdb8653" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/87779276-ffb2-4946-bee3-714ea1d4d911" />
 
  
 ## Fastq Download
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/a415e8ea-595d-4a56-815b-9a1fcc515e0b" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/bb5dc13a-ee03-4f0d-832e-e11a987a2ff6" />
 
 The ENA FASTQ Downloader is a built-in tool in OmixForge that lets you:
 - Fetch FASTQ files from the European Nucleotide Archive (ENA)
@@ -222,7 +222,7 @@ DRR654321
 6.  Once the pipeline is started you can not run the same pipeline, You can run a different pipeline.
 7.  User can press `Cancel` to cancel the run
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/de488985-699b-4e9e-b61b-15df94e1b18c" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/b2b77d12-6e3f-4094-91f4-aceb1300b2df" />
 
 
 ---
