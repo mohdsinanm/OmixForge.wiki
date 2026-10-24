@@ -235,9 +235,9 @@ Swtich to the **Pipeline Status** page.
 *   **Logs**: Select a run to view its live execution log. This mimics the terminal output of Nextflow.
 *   **Outputs**: Once a run is finished (or even during), you can find the results in the `outdir` you specified.
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/30215388-06c2-4ade-b9c3-da0ec65af79e" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/3e560d6b-d778-47e9-848c-9bd0659d5447" />
 
-<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/e3fce85d-c6b1-4f7a-96b5-6d76021dae4b" />
+<img width="1366"  alt="image" src="https://github.com/user-attachments/assets/bcf7eab4-12e6-4e67-82e7-741157d9b973" />
 
 ---
 
@@ -245,7 +245,7 @@ Swtich to the **Pipeline Status** page.
 
 OmixForge offers a **Private Mode** for scenarios where data security is paramount.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a9384213-b176-463e-b96d-7e5d952cf6a1" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/91e2ac31-5720-48f5-9e7e-a482e7cc5645" />
 
 
 ### How it Works
@@ -272,7 +272,7 @@ Extend OmixForge with community plugins.
 5.  To remove the installed plugin, click `manage` tab in the Plugin Store menu, Click the installed plugin
 6.  Press `Remove` to delete the plugin
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/6ddbebee-7bb9-4734-9cff-7f0436471b6a" />
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/f2fce921-1ece-4be0-af5a-76db59b0d19c" />
 
 ---
 
